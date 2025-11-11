@@ -1,0 +1,1 @@
+var json_MABALEREJO_9 = {"type":"FeatureCollection","name":"MABALEREJO_9","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Nama":"Mata Air Balerejo","Kapasitas":null},"geometry":{"type":"Point","coordinates":[112.380850506881941,-8.025744486401981]}}]}
